@@ -219,7 +219,7 @@ public class Game {
     private int calculateDestination(int currentPosition, int roll) {
         int target = currentPosition + roll;
 
-        // exact-win rule at square 25
+        // exact win rule at square 25
         if (target > 25) {
             return currentPosition;
         }
