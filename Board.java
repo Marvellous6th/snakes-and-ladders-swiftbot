@@ -13,12 +13,12 @@ public class Board {
         snakes = new LinkedHashMap<Integer, Integer>();
         ladders = new LinkedHashMap<Integer, Integer>();
 
-        // Valid 5x5 task-friendly positions
-        // snake head > tail, not same row as tail
+        // Valid 5x5 task friendly positions
+        // snake head > tail not same row as tail
         snakes.put(14, 7);
         snakes.put(22, 9);
 
-        // ladder bottom < top, not same row as top
+        // ladder bottom < top  not same row as top
         ladders.put(3, 11);
         ladders.put(10, 18);
     }
