@@ -9,12 +9,11 @@ public class SwiftBotNavigator {
     private final SwiftBotAPI bot;
     private final Board board;
 
-    // Replace these with your own calibration values
+    
     private final int moveSpeed = 50;
     private final int turnSpeed = 45;
-    private final int cellMoveTimeMs = 1300; // placeholder, calibrate this
-    private final int turn90TimeMs = 650;    // placeholder, calibrate this
-
+    private final int cellMoveTimeMs = 1300; 
+    private final int turn90TimeMs = 650;    
     private Heading heading;
     private int currentSquare;
 
@@ -81,7 +80,7 @@ public class SwiftBotNavigator {
             return;
         }
 
-        // 180 turn
+        // 180 degree turn
         if ((heading == Heading.EAST && desiredHeading == Heading.WEST)
                 || (heading == Heading.WEST && desiredHeading == Heading.EAST)
                 || (heading == Heading.NORTH && desiredHeading == Heading.SOUTH)
@@ -93,7 +92,7 @@ public class SwiftBotNavigator {
             return;
         }
 
-        // 90 turns
+        // 90 degree turn
         if ((heading == Heading.EAST && desiredHeading == Heading.NORTH)
                 || (heading == Heading.NORTH && desiredHeading == Heading.WEST)
                 || (heading == Heading.WEST && desiredHeading == Heading.SOUTH)
